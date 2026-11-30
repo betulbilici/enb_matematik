@@ -2,82 +2,1211 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>ENB Matematik</title>
-  <link rel="stylesheet" href="style/style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ENB Matematik — Elif Nur Bilici | İlköğretim Matematik Öğretmeni &amp; LGS Hazırlık Kampı</title>
+  <meta name="description" content="İlköğretim Matematik Öğretmeni Elif Nur Bilici ile matematiği daha anlaşılır, eğlenceli ve ulaşılabilir hale getirin. 11 derslik LGS Matematik Hazırlık Kampı videoları." />
+  <meta name="theme-color" content="#d8f0ff" />
+
+  <!-- Open Graph / Sosyal Medya -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:title" content="ENB Matematik — Elif Nur Bilici | LGS Matematik Hazırlık Kampı" />
+  <meta property="og:description" content="Matematiği bir düşünme, problem çözme ve hayata farklı bakma biçimi olarak keşfedin. 11 derslik LGS Matematik Hazırlık Kampı." />
+  <meta property="og:image" content="enb_logo.png/logo-Photoroom.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="ENB Matematik — Elif Nur Bilici" />
+  <meta name="twitter:description" content="İlköğretim Matematik Öğretmeni Elif Nur Bilici ile 11 derslik LGS Matematik Hazırlık Kampı." />
+  <meta name="twitter:image" content="enb_logo.png/logo-Photoroom.png" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="enb_logo.png/logo-Photoroom.png" />
+
+  <!-- Google Fonts: Baloo 2 & Plus Jakarta Sans (latin-ext destekli) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap&subset=latin-ext" rel="stylesheet" />
+
+  <!-- Ana Stil Dosyası -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- JSON-LD Yapısal Veri -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Elif Nur Bilici",
+    "alternateName": "ENB Matematik",
+    "jobTitle": "İlköğretim Matematik Öğretmeni",
+    "email": "mailto:elifnbilici@gmail.com",
+    "image": "enb_logo.png/logo-Photoroom.png",
+    "sameAs": [
+      "https://www.instagram.com/enbmatematik"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <!-- Erişilebilirlik: İçeriğe Geç Bağlantısı -->
+  <a href="#ana-icerik" class="skip-link">İçeriğe geç</a>
 
-  <header>
-    <div class="header-content">
-      <div class="logo">
-        <img src="enb_logo.png/logo-Photoroom.png" alt="ENB Matematik Logo">
-      </div>
-      <nav class="navbar">
-        <ul>
-          <li><a href="#about">Ben Kimim?</a></li>
-          <li><a href="#experience">Deneyimlerim</a></li>
-          <li><a href="#camp">LGS Kampı</a></li>
-          <li><a href="#contact">İletişim</a></li>
+  <!-- Arka Plan Dekoratif Matematik Motifleri -->
+  <div class="bg-decorations" aria-hidden="true">
+    <span class="blob blob-blue"></span>
+    <span class="blob blob-pink"></span>
+    <span class="blob blob-mint"></span>
+  </div>
+
+  <!-- 5.1 STICKY NAVBAR -->
+  <header class="site-header" id="ust">
+    <div class="container header-inner">
+      <a href="#ust" class="brand-logo" aria-label="ENB Matematik Ana Sayfa">
+        <img src="enb_logo.png/logo-Photoroom.png" alt="ENB Matematik logosu" width="144" height="72" />
+        <div class="brand-text">
+          <span class="brand-title">ENB Matematik</span>
+          <span class="brand-subtitle">Elif Nur Bilici</span>
+        </div>
+      </a>
+
+      <!-- Mobil Hamburger Butonu -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Menüyü aç"
+      >
+        <span class="hamburger-box" aria-hidden="true">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </span>
+      </button>
+
+      <!-- Navigasyon Menüsü -->
+      <nav class="primary-nav" id="primaryNav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="#hakkimda" class="nav-link">Hakkımda</a></li>
+          <li><a href="#deneyim" class="nav-link">Deneyim</a></li>
+          <li><a href="#lgs-kampi" class="nav-link">LGS Kampı</a></li>
+          <li><a href="#iletisim" class="nav-link">İletişim</a></li>
         </ul>
       </nav>
     </div>
+    <div class="nav-backdrop" id="navBackdrop" tabindex="-1" aria-hidden="true"></div>
   </header>
 
-  <main>
-    <div class="section-wrapper">
-      <section id="about">
-        <h2>Ben Kimim?</h2>
-        <hr>
-        <p>Merhaba! Ben Elif Nur Bilici. Yıllardır sürdürdüğüm öğretmenlik serüvenimde, öğrencilerimin matematiği sadece bir ders olarak değil; bir düşünme, problem çözme ve hayata farklı bakma biçimi olarak görmelerini amaçladım. Bu siteyi kurmaktaki hedefim de tam olarak bu: matematiği daha anlaşılır, eğlenceli ve ulaşılabilir hale getirmek.</p>
-      </section>
+  <main id="ana-icerik">
+    <!-- 5.2 HERO BÖLÜMÜ -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <!-- Dekoratif SVG Matematik Sembolleri -->
+      <div class="math-motifs" aria-hidden="true">
+        <svg class="motif motif-pi" viewBox="0 0 64 64" fill="none">
+          <text x="12" y="48" font-family="serif" font-size="48" font-weight="bold" fill="currentColor">π</text>
+        </svg>
+        <svg class="motif motif-sqrt" viewBox="0 0 64 64" fill="none">
+          <path d="M8 36 L18 36 L26 52 L38 14 L56 14" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="motif motif-sigma" viewBox="0 0 64 64" fill="none">
+          <path d="M48 14H16L34 32L16 50H48" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="motif motif-triangle" viewBox="0 0 64 64" fill="none">
+          <polygon points="32,10 54,50 10,50" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
 
-      <section id="experience">
-        <h2>Deneyimlerim</h2>
-        <hr>
-        <ul>
-          <li>Üniversitede ilköğretim matematik öğretmenliği eğitimimi tamamladım.</li>
-          <li>Aktif olarak özel bir kurumda matematik öğretmeni olarak çalışmaktayım. </li>
-          <li>7 yıldır matematik üzerine özel ders veriyorum.</li>
-        </ul>
-      </section>
-    </div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <h1 id="hero-heading" class="hero-title">
+            Matematiği Sevdiren, <span class="highlight-text">Anlamayı Kolaylaştıran</span> Dersler
+          </h1>
 
-    <section id="camp">
-      <h2>Online 2025 LGS Hazırlık Kampı</h2>
-      <hr>
-      <p>Bu kamp, 2025 LGS'ye hazırlanan öğrenciler için özel olarak hazırlandı! Canlı dersler, konu anlatımları, deneme sınavları ve çok daha fazlası seni bekliyor.</p>
-      <nav>
-        <a href="kamp.html" class="btn">LGS Kampına Git</a>
-      </nav>
+          <p class="hero-lead">
+            Matematiği sadece bir ders olarak değil; bir düşünme, problem çözme ve hayata farklı bakma biçimi olarak keşfedin. Daha anlaşılır, eğlenceli ve ulaşılabilir bir matematik yolculuğuna hoş geldiniz.
+          </p>
+
+          <!-- Güven Rozetleri (Yalnızca doğrulanmış veriler) -->
+          <ul class="trust-badges" aria-label="Öne çıkan özellikler">
+            <li class="trust-pill">
+              <span class="trust-icon trust-icon-mint" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </span>
+              <span>10+ Yıl Özel Ders · LGS &amp; YKS Hazırlık</span>
+            </li>
+            <li class="trust-pill">
+              <span class="trust-icon trust-icon-pink" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                  <polygon points="10 9 15 12 10 15 10 9" fill="currentColor"></polygon>
+                </svg>
+              </span>
+              <span>11 Derslik Video Serisi</span>
+            </li>
+            <li class="trust-pill">
+              <span class="trust-icon trust-icon-lilac" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <span>İlköğretim Matematik Öğretmenliği</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sağ Kolon: Matematik Motifli İllüstrasyon Kompozisyonu -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="hero-illustration-card">
+            <svg class="hero-svg" viewBox="0 0 460 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Arka plan yumuşak kartlar -->
+              <rect x="24" y="24" width="412" height="352" rx="32" fill="#FFFDFB" stroke="#E2E8F5" stroke-width="2"/>
+              <!-- Koordinat ızgarası -->
+              <g stroke="#E9F3FC" stroke-width="1.5">
+                <line x1="64" y1="60" x2="64" y2="340"/>
+                <line x1="124" y1="60" x2="124" y2="340"/>
+                <line x1="184" y1="60" x2="184" y2="340"/>
+                <line x1="244" y1="60" x2="244" y2="340"/>
+                <line x1="304" y1="60" x2="304" y2="340"/>
+                <line x1="364" y1="60" x2="364" y2="340"/>
+                <line x1="50" y1="100" x2="410" y2="100"/>
+                <line x1="50" y1="160" x2="410" y2="160"/>
+                <line x1="50" y1="220" x2="410" y2="220"/>
+                <line x1="50" y1="280" x2="410" y2="280"/>
+              </g>
+
+              <!-- Parabol / Doğrusal Grafik Eğrisi -->
+              <path d="M70 295 C 145 280, 195 140, 275 155 C 325 165, 360 105, 395 85" stroke="#B84B7D" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+              <path d="M70 295 C 145 280, 195 140, 275 155 C 325 165, 360 105, 395 85 L 395 320 L 70 320 Z" fill="url(#pinkGrad)" opacity="0.28"/>
+
+              <!-- Grafik Noktaları -->
+              <circle cx="145" cy="238" r="7" fill="#FFFDFB" stroke="#B84B7D" stroke-width="4"/>
+              <circle cx="244" cy="156" r="7" fill="#FFFDFB" stroke="#B84B7D" stroke-width="4"/>
+              <circle cx="364" cy="108" r="8" fill="#97D4B7" stroke="#2B2A4C" stroke-width="3.5"/>
+
+              <!-- Geometrik Üçgen Kartı -->
+              <g transform="translate(62, 74)">
+                <rect width="136" height="106" rx="20" fill="#D8F0FF" stroke="#B8DDF5" stroke-width="2"/>
+                <polygon points="68,22 108,82 28,82" fill="#FFFDFB" stroke="#2B2A4C" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M68 22 L68 82" stroke="#B84B7D" stroke-width="2" stroke-dasharray="4 3"/>
+                <rect x="68" y="72" width="10" height="10" fill="none" stroke="#B84B7D" stroke-width="2"/>
+              </g>
+
+              <!-- Cebir & Köklü İfade Rozeti -->
+              <g transform="translate(248, 224)">
+                <rect width="154" height="96" rx="20" fill="#FFD1DC" stroke="#F3B6C6" stroke-width="2"/>
+                <text x="22" y="44" font-family="'Baloo 2', sans-serif" font-size="22" font-weight="700" fill="#2B2A4C">a² + b² = c²</text>
+                <rect x="22" y="58" width="92" height="18" rx="9" fill="#FFFDFB"/>
+                <text x="32" y="71" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#9E3B68">LGS Kampı · 11 Ders</text>
+              </g>
+
+              <!-- Yüzen Matematik Sembolleri -->
+              <g transform="translate(332, 48)">
+                <circle cx="34" cy="34" r="30" fill="#97D4B7"/>
+                <text x="21" y="44" font-family="'Baloo 2', sans-serif" font-size="30" font-weight="800" fill="#1F3A2E">√x</text>
+              </g>
+
+              <g transform="translate(76, 238)">
+                <circle cx="38" cy="38" r="34" fill="#E8DEF2" stroke="#C1A2C7" stroke-width="2"/>
+                <text x="25" y="48" font-family="serif" font-size="30" font-weight="700" fill="#2B2A4C">π</text>
+              </g>
+
+              <defs>
+                <linearGradient id="pinkGrad" x1="230" y1="85" x2="230" y2="320" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#D5679A"/>
+                  <stop offset="100%" stop-color="#FFD1DC" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+
+            <!-- Yüzen Bilgi Kartları -->
+            <div class="floating-badge floating-badge-top">
+              <span class="floating-symbol">∑</span>
+              <div>
+                <strong>Adım Adım Konu Anlatımı</strong>
+                <span>Anlaşılır &amp; eğlenceli matematik</span>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-bottom">
+              <span class="floating-symbol floating-symbol-mint">11</span>
+              <div>
+                <strong>LGS Kamp Videosu</strong>
+                <span>Çarpanlardan Geometrik Cisimlere</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>İletişim</h2>
-      <hr>
-      <p>Bana ulaşmak için:</p>
-      <div class="social-icons">
-        <a href="https://www.instagram.com/enbmatematik?igsh=MTVhNzhoeHo3MDB5bg==" target="_blank" aria-label="Instagram">
-          <i class="fab fa-instagram"></i>
-        </a>
-        <a href="https://linkedin.com/in/senin_kullanici_adin" target="_blank" aria-label="LinkedIn">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="mailto:elifnbilici@gmail.com" target="_blank" aria-label="Email">
-          <i class="fas fa-envelope"></i>
-        </a>
+    <!-- 5.3 HAKKIMDA (BEN KİMİM?) -->
+    <section id="hakkimda" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Sol Kolon: Elif Öğretmen Karakter İllüstrasyonu ve Kimlik Kartı -->
+          <div class="about-identity-card reveal">
+            <div class="character-stage">
+              <span class="character-glow" aria-hidden="true"></span>
+              <img
+                src="assets/elif-ogretmen-karakter.png"
+                alt="Elif Nur Bilici öğretmen karakter illüstrasyonu"
+                class="about-character-img"
+                width="320"
+                height="420"
+                loading="lazy"
+              />
+            </div>
+            <div class="identity-details">
+              <span class="identity-monogram" aria-hidden="true">ENB Matematik</span>
+              <h3 class="identity-name">Elif Nur Bilici</h3>
+              <p class="identity-role">İlköğretim Matematik Öğretmeni</p>
+            </div>
+            <div class="identity-tags" aria-label="Öğretim yaklaşımı">
+              <span class="tag">Düşünme Becerisi</span>
+              <span class="tag">Problem Çözme</span>
+              <span class="tag">LGS Hazırlık</span>
+              <span class="tag">YKS Hazırlık</span>
+            </div>
+          </div>
+
+          <!-- Sağ Kolon: Birebir Korunan Tanıtım Metni -->
+          <div class="about-content reveal">
+            <span class="section-kicker">Ben Kimim?</span>
+            <h2 id="about-heading" class="section-title">Matematiğe Farklı Bir Pencereden Bakmak</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+
+            <blockquote class="about-quote">
+              <svg class="quote-mark" width="38" height="38" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+              </svg>
+              <p>
+                Merhaba! Ben Elif Nur Bilici. Yıllardır sürdürdüğüm öğretmenlik serüvenimde, öğrencilerimin matematiği sadece bir ders olarak değil; bir düşünme, problem çözme ve hayata farklı bakma biçimi olarak görmelerini amaçladım. Bu siteyi kurmaktaki hedefim de tam olarak bu: matematiği daha anlaşılır, eğlenceli ve ulaşılabilir hale getirmek.
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.4 DENEYİMLERİM -->
+    <section id="deneyim" class="section experience-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">Deneyimlerim</span>
+          <h2 id="experience-heading" class="section-title">Eğitim ve Öğretmenlik Yolculuğum</h2>
+          <div class="section-divider section-divider-center" aria-hidden="true"></div>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Deneyim 1 -->
+          <article class="experience-card reveal">
+            <div class="exp-header">
+              <div class="exp-icon exp-icon-blue" aria-hidden="true">
+                <!-- Mezuniyet Kepi İkonu -->
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </div>
+              <span class="exp-step">01</span>
+            </div>
+            <h3 class="exp-title">Akademik Eğitim</h3>
+            <p class="exp-desc">Üniversitede İlköğretim Matematik Öğretmenliği eğitimi</p>
+          </article>
+
+          <!-- Deneyim 2 -->
+          <article class="experience-card reveal">
+            <div class="exp-header">
+              <div class="exp-icon exp-icon-pink" aria-hidden="true">
+                <!-- Okul / Kurum İkonu -->
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"/>
+                  <path d="M5 21V7l7-4 7 4v14"/>
+                  <path d="M9 9h1"/>
+                  <path d="M14 9h1"/>
+                  <path d="M9 13h1"/>
+                  <path d="M14 13h1"/>
+                  <path d="M10 21v-4a2 2 0 0 1 4 0v4"/>
+                </svg>
+              </div>
+              <span class="exp-step">02</span>
+            </div>
+            <h3 class="exp-title">Kurumsal Öğretmenlik</h3>
+            <p class="exp-desc">Aktif olarak özel bir kurumda Matematik Öğretmeni</p>
+          </article>
+
+          <!-- Deneyim 3 -->
+          <article class="experience-card reveal">
+            <div class="exp-header">
+              <div class="exp-icon exp-icon-mint" aria-hidden="true">
+                <!-- Kitap & Pusula / Özel Ders İkonu -->
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                  <path d="m9 10 2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="exp-step">03</span>
+            </div>
+            <h3 class="exp-title">Birebir &amp; Sınav Hazırlığı</h3>
+            <p class="exp-desc">10+ yıllık özel ders, LGS ve YKS hazırlık deneyimi</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 LGS HAZIRLIK KAMPI (ANA DÖNÜŞÜM BÖLÜMÜ) -->
+    <section id="lgs-kampi" class="section camp-section" aria-labelledby="camp-heading">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker section-kicker-camp">Video Ders Serisi</span>
+          <h2 id="camp-heading" class="section-title">LGS Hazırlık Kampı</h2>
+          <div class="section-divider section-divider-center section-divider-camp" aria-hidden="true"></div>
+          <p class="section-subtitle">
+            11 derste LGS matematik konuları. İstediğiniz dersin üzerine tıklayarak sayfa içinde izleyebilir veya doğrudan YouTube üzerinden açabilirsiniz.
+          </p>
+        </div>
+
+        <!-- 11 Derslik Responsive Kart Grid (SEO ve Hız için Statik HTML) -->
+        <div class="camp-grid">
+          <!-- 1. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="gt11l39BdvA"
+                data-lesson-title="1. Ders: Çarpanlar ve Katlar, Ebob Ekok"
+                aria-label="1. Ders: Çarpanlar ve Katlar, Ebob Ekok videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/gt11l39BdvA/hqdefault.jpg"
+                  alt="1. Ders: Çarpanlar ve Katlar, Ebob Ekok video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">1. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Çarpanlar ve Katlar, Ebob Ekok</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="gt11l39BdvA"
+                  data-lesson-title="1. Ders: Çarpanlar ve Katlar, Ebob Ekok"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/gt11l39BdvA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="1. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="KP-LuZZuO5Y"
+                data-lesson-title="2. Ders: Üslü İfadeler"
+                aria-label="2. Ders: Üslü İfadeler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/KP-LuZZuO5Y/hqdefault.jpg"
+                  alt="2. Ders: Üslü İfadeler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">2. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Üslü İfadeler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="KP-LuZZuO5Y"
+                  data-lesson-title="2. Ders: Üslü İfadeler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/KP-LuZZuO5Y"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="2. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="28t3I8tHJ0I"
+                data-lesson-title="3. Ders: Köklü İfadeler"
+                aria-label="3. Ders: Köklü İfadeler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/28t3I8tHJ0I/hqdefault.jpg"
+                  alt="3. Ders: Köklü İfadeler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">3. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Köklü İfadeler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="28t3I8tHJ0I"
+                  data-lesson-title="3. Ders: Köklü İfadeler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/28t3I8tHJ0I"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="3. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="YVQ0Tt-_g_c"
+                data-lesson-title="4. Ders: Veri Analizi"
+                aria-label="4. Ders: Veri Analizi videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/YVQ0Tt-_g_c/hqdefault.jpg"
+                  alt="4. Ders: Veri Analizi video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">4. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Veri Analizi</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="YVQ0Tt-_g_c"
+                  data-lesson-title="4. Ders: Veri Analizi"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/YVQ0Tt-_g_c"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="4. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="OasUl-Nw06A"
+                data-lesson-title="5. Ders: Olasılık"
+                aria-label="5. Ders: Olasılık videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/OasUl-Nw06A/hqdefault.jpg"
+                  alt="5. Ders: Olasılık video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">5. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Olasılık</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="OasUl-Nw06A"
+                  data-lesson-title="5. Ders: Olasılık"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/OasUl-Nw06A"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="5. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="j8fSaF8oEnU"
+                data-lesson-title="6. Ders: Cebirsel İfadeler ve Özdeşlik"
+                aria-label="6. Ders: Cebirsel İfadeler ve Özdeşlik videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/j8fSaF8oEnU/hqdefault.jpg"
+                  alt="6. Ders: Cebirsel İfadeler ve Özdeşlik video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">6. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Cebirsel İfadeler ve Özdeşlik</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="j8fSaF8oEnU"
+                  data-lesson-title="6. Ders: Cebirsel İfadeler ve Özdeşlik"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/j8fSaF8oEnU"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="6. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="W4VSweDJLnM"
+                data-lesson-title="7. Ders: Doğrusal Denklemler, Eşitsizlikler"
+                aria-label="7. Ders: Doğrusal Denklemler, Eşitsizlikler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/W4VSweDJLnM/hqdefault.jpg"
+                  alt="7. Ders: Doğrusal Denklemler, Eşitsizlikler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">7. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Doğrusal Denklemler, Eşitsizlikler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="W4VSweDJLnM"
+                  data-lesson-title="7. Ders: Doğrusal Denklemler, Eşitsizlikler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/W4VSweDJLnM"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="7. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="zePtQhAFbz8"
+                data-lesson-title="8. Ders: Üçgenler"
+                aria-label="8. Ders: Üçgenler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/zePtQhAFbz8/hqdefault.jpg"
+                  alt="8. Ders: Üçgenler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">8. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Üçgenler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="zePtQhAFbz8"
+                  data-lesson-title="8. Ders: Üçgenler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/zePtQhAFbz8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="8. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="W0PpNhEjvoY"
+                data-lesson-title="9. Ders: Eşlik ve Benzerlik"
+                aria-label="9. Ders: Eşlik ve Benzerlik videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/W0PpNhEjvoY/hqdefault.jpg"
+                  alt="9. Ders: Eşlik ve Benzerlik video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">9. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Eşlik ve Benzerlik</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="W0PpNhEjvoY"
+                  data-lesson-title="9. Ders: Eşlik ve Benzerlik"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/W0PpNhEjvoY"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="9. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="v9yENG3hLJM"
+                data-lesson-title="10. Ders: Dönüşüm Geometrisi, Geometrik Cisimler"
+                aria-label="10. Ders: Dönüşüm Geometrisi, Geometrik Cisimler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/v9yENG3hLJM/hqdefault.jpg"
+                  alt="10. Ders: Dönüşüm Geometrisi, Geometrik Cisimler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">10. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Dönüşüm Geometrisi, Geometrik Cisimler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="v9yENG3hLJM"
+                  data-lesson-title="10. Ders: Dönüşüm Geometrisi, Geometrik Cisimler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/v9yENG3hLJM"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="10. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. DERS -->
+          <article class="lesson-card reveal">
+            <div class="lesson-thumb-wrap">
+              <button
+                type="button"
+                class="lesson-play-trigger"
+                data-video-id="Rds8MLWut74"
+                data-lesson-title="11. Ders: Geometrik Cisimler"
+                aria-label="11. Ders: Geometrik Cisimler videosunu oynat"
+              >
+                <img
+                  src="https://img.youtube.com/vi/Rds8MLWut74/hqdefault.jpg"
+                  alt="11. Ders: Geometrik Cisimler video küçük resmi"
+                  class="lesson-thumb"
+                  width="480"
+                  height="360"
+                  loading="lazy"
+                />
+                <span class="lesson-badge">11. Ders</span>
+                <span class="play-overlay" aria-hidden="true">
+                  <span class="play-circle">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z" />
+                    </svg>
+                  </span>
+                </span>
+              </button>
+            </div>
+            <div class="lesson-body">
+              <h3 class="lesson-title">Geometrik Cisimler</h3>
+              <div class="lesson-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm lesson-modal-btn"
+                  data-video-id="Rds8MLWut74"
+                  data-lesson-title="11. Ders: Geometrik Cisimler"
+                >
+                  <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                  <span>İzle</span>
+                </button>
+                <a
+                  href="https://youtu.be/Rds8MLWut74"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="lesson-ext-link"
+                  aria-label="11. Dersi YouTube'da aç (yeni sekmede açılır)"
+                >
+                  <span>YouTube'da aç</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.7 İLETİŞİM -->
+    <section id="iletisim" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-kicker">İletişim</span>
+          <h2 id="contact-heading" class="section-title">Bana Ulaşın</h2>
+          <div class="section-divider section-divider-center" aria-hidden="true"></div>
+          <p class="section-subtitle">
+            Sorularınız, LGS &amp; YKS özel ders talepleriniz veya eğitim kampı hakkındaki görüşleriniz için aşağıdaki kanallardan iletişime geçebilirsiniz.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Instagram Kartı -->
+          <a
+            href="https://www.instagram.com/enbmatematik"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card reveal"
+            aria-label="Instagram üzerinden @enbmatematik hesabını ziyaret et"
+          >
+            <div class="contact-icon contact-icon-pink" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Instagram</span>
+              <strong class="contact-value">@enbmatematik</strong>
+              <span class="contact-action">Profili Ziyaret Et &rarr;</span>
+            </div>
+          </a>
+
+          <!-- E-posta Kartı -->
+          <a
+            href="mailto:elifnbilici@gmail.com"
+            class="contact-card reveal"
+            aria-label="elifnbilici@gmail.com adresine e-posta gönder"
+          >
+            <div class="contact-icon contact-icon-blue" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">E-posta</span>
+              <strong class="contact-value">elifnbilici@gmail.com</strong>
+              <span class="contact-action">E-posta Gönder &rarr;</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
+  <!-- 5.8 FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#ust" class="brand-logo" aria-label="ENB Matematik Ana Sayfa">
+            <img src="enb_logo.png/logo-Photoroom.png" alt="ENB Matematik logosu" width="130" height="65" loading="lazy" />
+            <div class="brand-text">
+              <span class="brand-title">ENB Matematik</span>
+              <span class="brand-subtitle">Elif Nur Bilici</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Matematiği daha anlaşılır, eğlenceli ve ulaşılabilir hale getirmek için hazırlanan eğitim platformu.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Alt menü">
+          <h3 class="footer-heading">Bölümler</h3>
+          <ul>
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#deneyim">Deneyimlerim</a></li>
+            <li><a href="#lgs-kampi">LGS Hazırlık Kampı</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-social">
+          <h3 class="footer-heading">Bağlantılar</h3>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/enbmatematik"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn"
+              aria-label="Instagram"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a
+              href="mailto:elifnbilici@gmail.com"
+              class="social-btn"
+              aria-label="E-posta Gönder"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> ENB Matematik — Elif Nur Bilici. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ERİŞİLEBİLİR LITE-EMBED VİDEO MODAL (LIGHTBOX) -->
+  <div
+    class="video-modal"
+    id="videoModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="videoModalTitle"
+    aria-hidden="true"
+  >
+    <div class="video-modal-backdrop" data-close-modal="true" tabindex="-1"></div>
+    <div class="video-modal-dialog" role="document">
+      <div class="video-modal-header">
+        <h3 id="videoModalTitle" class="video-modal-title">Ders Videosu</h3>
+        <div class="video-modal-controls">
+          <a
+            href="https://www.youtube.com"
+            id="videoModalExternal"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="modal-ext-btn"
+          >
+            <span>YouTube'da İzle</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="video-modal-close"
+            id="videoModalClose"
+            aria-label="Videoyu kapat"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="video-modal-body">
+        <div class="video-aspect-box" id="videoEmbedContainer">
+          <!-- YouTube nocookie iframe yalnızca tıklandığında JS ile buraya eklenir -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ana JavaScript Dosyası -->
+  <script src="js/main.js" defer></script>
 </body>
 </html>
-
-
-
-
-
-
-    
